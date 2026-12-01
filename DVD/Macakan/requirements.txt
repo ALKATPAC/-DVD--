@@ -1,0 +1,6 @@
+defusedxml==0.7.1
+future==0.18.2
+Glances==3.2.3.1
+Markdown==3.3.4
+psutil==5.8.0
+windows-curses==2.2.0
