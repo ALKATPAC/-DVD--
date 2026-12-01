@@ -1,0 +1,74 @@
+/* Общие стили */
+ body {
+ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Установка шрифта */
+ margin: 0; /* Убираем внешние отступы */
+ padding: 0; /* Убираем внутренние отступы */
+ background-color: #353746; /* Цвет фона */
+ color: #eeeeec; /* Цвет текста */
+}
+/* Заголовок */
+ header {
+ background-color: #464c5e; /* Цвет фона */
+ font-size: 56px; /* Увеличение размера шрифта */
+ padding: 20px; /* Внутренние отступы */
+ height: 90px;
+ text-align: center; /* Выравнивание текста по центру */
+ color: #FFC000; /* Цвет текста */
+ margin-bottom: 20px; /* Внешний отступ снизу */
+ -webkit-text-stroke: 2px #FFC000; /* Обводка текста */
+ -webkit-text-fill-color: transparent; /* Цвет текста за обводкой */
+}
+/* Стили для контейнера */
+.container {
+ margin: 20px auto; /* Центрирование контейнера */ }
+/* Стили для таблицы */
+.game-list {
+ width: calc(100% - 40px); /* Ширина таблицы с учетом зазора */
+ border-collapse: collapse; /* Слияние границ ячеек */
+ margin: 20px; /* Внешний отступ */
+ font-size: 34px; /* Увеличение размера шрифта */ }
+/* Стили для заголовков таблицы */
+.game-list th {
+ background-color: #464c5e; /* Цвет фона */
+ font-size: 44px;
+ color: #FFC000; /* Цвет текста */
+ padding: 15px; /* Внутренние отступы */
+ text-align: center; /* Выравнивание текста по центру */ }
+/* Стили для ячеек таблицы */
+.game-list td {
+ padding: 15px; /* Внутренние отступы */
+ text-align: center; /* Выравнивание текста по центру */ }
+.game-list td:nth-child(1) {
+ width: 380px;
+}
+/* Стили для ячейки "Описание" */
+.game-list td:nth-child(2) {
+    text-align: left; /* Выравнивание текста влево */
+    font-size: 24px;
+}
+/* Стили для четных строк таблицы */
+.game-list tr:nth-child(even) {
+    background-color: #3a3e4d; /* Цвет фона */
+}
+/*Стили для нечетных строк таблицы */
+.game-list tr:nth-child(odd) {
+    background-color: #464c5e; /* Цвет фона */
+}
+/*Стили для строк таблицы */
+.game-list tr {
+transition: background-color 0.3s;
+}
+/*Стили для строк таблицы при наведении */
+.game-list tr:hover {
+    background-color: #4f5469; /* Цвет фона при наведении */
+}
+/* Стили для ссылок */
+a {
+    color: #FFC000; /* Цвет ссылок */
+    text-decoration: none; /* Убираем подчеркивание */
+}
+/* Стили для ссылок при наведении */
+a:hover {
+    color: #ffd903; /* Цвет ссылок при наведении */
+    text-decoration: underline;
+}
